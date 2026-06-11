@@ -1,0 +1,11 @@
+{
+	"folders": [
+		{
+			"path": "../nx-witness-monitor"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {}
+}
